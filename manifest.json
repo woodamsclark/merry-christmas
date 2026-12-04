@@ -1,0 +1,9 @@
+{
+  "id": "merry-christmas",
+  "name": "Merry Christmas",
+  "version": "1.0.2",
+  "minAppVersion": "1.0.0",
+  "description": "Makes it snow in Obsidian on Christmas Day.",
+  "author": "Woody",
+  "isDesktopOnly": false
+}
